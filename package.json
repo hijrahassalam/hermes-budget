@@ -1,0 +1,22 @@
+{
+  "name": "hermes-budget",
+  "version": "1.0.0",
+  "description": "Token budget enforcement for multi-tenant AI agents",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "keywords": [
+    "token-budget",
+    "multi-tenant",
+    "ai-agents",
+    "llm",
+    "cost-control",
+    "hermes"
+  ],
+  "author": "hijrahassalam",
+  "license": "MIT",
+  "dependencies": {}
+}
